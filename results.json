@@ -1,0 +1,121 @@
+{
+  "made up, 60 series": {
+    "seasonsplit": 1.979,
+    "Holt-Winters, week": 9.408,
+    "same as last week": 8.088,
+    "same as last year": 18.767,
+    "the truth itself": 1.554,
+    "inside": 0.787,
+    "inside, not stretched": 0.719,
+    "trend error": 0.237,
+    "week error": 0.122,
+    "year error": 0.265,
+    "surprises found": 1.0,
+    "false surprises": 0.0,
+    "bend": 1.425,
+    "seconds": 0.062
+  },
+  "made up, 60 new series": {
+    "seasonsplit": 1.88,
+    "Holt-Winters, week": 8.874,
+    "same as last week": 5.734,
+    "same as last year": 18.906,
+    "the truth itself": 1.559,
+    "inside": 0.811,
+    "inside, not stretched": 0.748,
+    "trend error": 0.228,
+    "week error": 0.127,
+    "year error": 0.25,
+    "surprises found": 1.0,
+    "false surprises": 0.0,
+    "bend": 1.703,
+    "seconds": 0.062
+  },
+  "better than Holt-Winters": 57,
+  "better than Holt-Winters, new": 56,
+  "random walks, 60 series": {
+    "seasonsplit": 8.577,
+    "same as yesterday": 4.738,
+    "inside": 0.751,
+    "inside, not stretched": 0.474
+  },
+  "random walks, 60 new series": {
+    "seasonsplit": 9.664,
+    "same as yesterday": 4.941,
+    "inside": 0.738,
+    "inside, not stretched": 0.425
+  },
+  "passengers, error in %": [
+    {
+      "year": 1953,
+      "seasonsplit": 5.1,
+      "Holt-Winters": 4.9,
+      "same as last year": 12.1,
+      "inside": 7,
+      "inside, not stretched": 4
+    },
+    {
+      "year": 1954,
+      "seasonsplit": 10.4,
+      "Holt-Winters": 4.8,
+      "same as last year": 6.8,
+      "inside": 2,
+      "inside, not stretched": 1
+    },
+    {
+      "year": 1955,
+      "seasonsplit": 5.1,
+      "Holt-Winters": 7.2,
+      "same as last year": 15.8,
+      "inside": 11,
+      "inside, not stretched": 4
+    },
+    {
+      "year": 1956,
+      "seasonsplit": 5.1,
+      "Holt-Winters": 3.2,
+      "same as last year": 13.5,
+      "inside": 11,
+      "inside, not stretched": 8
+    },
+    {
+      "year": 1957,
+      "seasonsplit": 3.3,
+      "Holt-Winters": 4.0,
+      "same as last year": 10.8,
+      "inside": 11,
+      "inside, not stretched": 10
+    },
+    {
+      "year": 1958,
+      "seasonsplit": 12.0,
+      "Holt-Winters": 9.4,
+      "same as last year": 3.1,
+      "inside": 1,
+      "inside, not stretched": 1
+    },
+    {
+      "year": 1959,
+      "seasonsplit": 8.8,
+      "Holt-Winters": 3.6,
+      "same as last year": 11.1,
+      "inside": 11,
+      "inside, not stretched": 11
+    },
+    {
+      "year": 1960,
+      "seasonsplit": 3.4,
+      "Holt-Winters": 3.3,
+      "same as last year": 10.0,
+      "inside": 11,
+      "inside, not stretched": 10
+    }
+  ],
+  "passengers, mean": {
+    "seasonsplit": 6.65,
+    "Holt-Winters": 5.05,
+    "same as last year": 10.4,
+    "inside": 8.12,
+    "inside, not stretched": 6.12
+  }
+}
