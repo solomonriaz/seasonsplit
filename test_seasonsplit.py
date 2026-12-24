@@ -111,3 +111,13 @@ def test_holt_winters_is_a_fair_opponent():
         10 + 0.5 * ahead + np.tile([3.0, -1, 0, -2], 3), abs=0.3
     )
     assert AHEAD == 90
+
+
+@pytest.mark.parametrize("n", [11, 14, 20, 30, 40])
+def test_short_series(n):
+    t = np.arange(float(n))
+    for seed in range(6):
+        y = 5 + 0.1 * t + np.random.default_rng(seed).normal(0, 0.3, n)
+        for seasons in ([], [Season(7, 3)]):
+            middle = Model(seasons).fit(t, y).forecast([n]).middle[0]
+            assert middle == pytest.approx(5 + 0.1 * n, abs=1.5)
