@@ -102,6 +102,8 @@ class Model:
             mixed = left @ hinges
             a = (hinges.T * weight) @ hinges - mixed.T @ inner @ mixed
             c = (hinges.T * weight) @ y - mixed.T @ inner @ (left @ y)
+            # With few values, several places to bend mean the same. This makes the answer unique.
+            a += 1e-10 * np.trace(a) * np.eye(len(a))
             self.bends = lasso(a, c, noise**2 / self.bend)
             self.waves = inner @ (left @ y - mixed @ self.bends)
             before, rest = rest, y - smooth @ self.waves - hinges @ self.bends
